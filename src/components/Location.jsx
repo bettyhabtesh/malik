@@ -8,7 +8,7 @@ export default function Location() {
   return (
     <section id="location" className="relative py-24 sm:py-32 overflow-hidden" ref={ref}>
       <div className="absolute inset-0 bg-gradient-to-b from-dark via-[#131511] to-dark" />
-      <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,rgba(156,175,136,0.06)_0%,transparent_0%)]" />
+      <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,rgba(156,175,136,0.06)_0%,transparent_60%)]" />
 
       <div className="relative z-10 max-w-6xl mx-auto px-4 sm:px-6">
         {/* Section header */}
